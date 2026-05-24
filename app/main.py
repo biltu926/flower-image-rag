@@ -13,5 +13,6 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+# This part is for the API routes and serving static files (images) -- For local Reactjs frontend run.
 app.include_router(api_router, prefix="/api")
 app.mount("/data", StaticFiles(directory="data"), name="data")

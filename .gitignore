@@ -1,0 +1,12 @@
+.__pycache__/
+
+.Python
+build/
+.venv/
+venv/
+env/
+
+.index
+.log
+
+data/
